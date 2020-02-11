@@ -1,4 +1,4 @@
-strip the route engine tail , get the hostname and compare with expected result
+strip the routing engine tail charaters re0/re1 in the returned hostname , and compare with expected result
 ```
 ---
 - name: test when condition and re handle
