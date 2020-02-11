@@ -1,3 +1,5 @@
+strip the routing engine tail charaters re0/re1 in the returned hostname , and compare with expected result
+```
 ---
 - name: test when condition and re handle
   hosts:
@@ -16,6 +18,8 @@
   - debug:
       var: stripped
 
+
   - debug:
-      msg: "{{stripped[0]}}  matched hostname1 "
+      msg: "matched"
     when: stripped[0] == "hostname1"
+```
