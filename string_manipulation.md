@@ -1,3 +1,4 @@
+strip the route engine tail , get the hostname and compare with expected result
 ```
 ---
 - name: test when condition and re handle
