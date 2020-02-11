@@ -18,8 +18,7 @@ strip the routing engine tail charaters re0/re1 in the returned hostname , and c
   - debug:
       var: stripped
 
-
   - debug:
-      msg: "matched"
+      msg: "{{stripped[0]}}  matched hostname1 "
     when: stripped[0] == "hostname1"
 ```
